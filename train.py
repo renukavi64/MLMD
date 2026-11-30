@@ -50,26 +50,26 @@ models={
 }
 param_grids={
   "Logistic Regression":{
-    "model_ _C":[0.1,1,10],
-    "model_ _solver":["liblinear"]
+    "model__C":[0.1,1,10],
+    "model__solver":["liblinear"]
   },
   "KNN":{
-    "model_ _n_neighbors":[3,5,7,9],
-    "model_ _weights":["uniform","distance"]
+    "model__n_neighbors":[3,5,7,9],
+    "model__weights":["uniform","distance"]
   },
   "Decision Tree":{
-    "model_ _max_depth":[None,3,5,10],
-    "model_ _min_samples_split":[2,5,10]
+    "model__max_depth":[None,3,5,10],
+    "model__min_samples_split":[2,5,10]
   },
   "Random Forest":{
-    "model_ _n_estimators":[100,200],
-    "model_ _max_depth":[None,5,10],
-    "model_ _min_samples_split":[2,5]
+    "model__n_estimators":[100,200],
+    "model__max_depth":[None,5,10],
+    "model__min_samples_split":[2,5]
   },
   "SVM":{
-    "model_ _C":[0.1,1,10],
-    "model_ _kernel":["linear","rbf"],
-    "model_ _gamma":["scale","auto"]
+    "model__C":[0.1,1,10],
+    "model__kernel":["linear","rbf"],
+    "model__gamma":["scale","auto"]
   }
 }
 results=[]

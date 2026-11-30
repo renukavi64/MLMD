@@ -10,12 +10,12 @@ MODEL_PATH="best_model.joblib"
 def model():
   assert os.path.exists(MODEL_PATH),"Model file not found!"
   return joblib.load(MODEL_PATH)
-  @pytest.fixture
+@pytest.fixture
 def sample_data():
-    data=load_breast_cancer()
-    X=pd.DataFrame(
-      data.data,
-      columns=data.feature_names
+  data=load_breast_cancer()
+  X=pd.DataFrame(
+   data.data,
+   columns=data.feature_names
     )
     return X.iloc[:5]
 def test_model_loads(model):

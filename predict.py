@@ -12,7 +12,7 @@ def make_prediction(model,input_data):
     "prediction":result,
     "probabilities":{
       "malignant":probabilities[0][0],
-      "bengin":probabilities[0][1]
+      "benign":probabilities[0][1]
     }
   }
   if __name__==" __main__":

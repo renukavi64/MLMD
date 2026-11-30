@@ -11,7 +11,7 @@ def model():
   assert os.path.exists(MODEL_PATH),"Model file not found!"
   return joblib.load(MODEL_PATH)
   @pytest.fixture
-defsample_data():
+def sample_data():
     data=load_breast_cancer()
     X=pd.DataFrame(
       data.data,

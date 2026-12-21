@@ -2,10 +2,10 @@ import pickle
 import numpy as np
 from fastapi import FastAPI
 from pydantic import BaseModel,Field
-app=FastAPI(title="iris prediction API")
+app=FastAPI(title="Iris prediction API")
 with open("iris_model.pkl","rb") as file:
   model=pickle.load(file)
-class irisInput(BaseModel):
+class IrisInput(BaseModel):
   sepal_length:float=Field(gt=0)
   sepal_width:float=Field(gt=0)
   petal_length:float=Field(gt=0)

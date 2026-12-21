@@ -1,5 +1,5 @@
-FastAPI
-Unicorn
-Scikit-learn
-NumPy
-Requests
+fastapi
+uvicorn
+scikit-learn
+numPy
+requests

@@ -10,7 +10,7 @@ class IrisInput(BaseModel):
   sepal_width:float=Field(gt=0)
   petal_length:float=Field(gt=0)
   petal_width:float=Field(gt=0)
-  flower_names=["Setosa","Versicolor","Virginica"]
+flower_names=["Setosa","Versicolor","Virginica"]
   @app.post("/predict")
   def predict_flower(data:IrisInput):
     input_data=np.array([[
